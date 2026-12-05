@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:00:19.707830Z",
+  "generatedAt": "2026-12-05T18:45:20.796337Z",
   "metrics": [
     {
       "id": "debt",
@@ -76,8 +76,8 @@
       "id": "ibov",
       "label": "IBOVESPA",
       "description": "Índice da bolsa brasileira",
-      "value": "171.005 pts",
-      "delta": "-4,12%",
+      "value": "170.284 pts",
+      "delta": "-4,52%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -90,8 +90,8 @@
       "id": "ewz",
       "label": "EWZ",
       "description": "ETF Brasil em Nova York",
-      "value": "US$ 31,27",
-      "delta": "-6,03%",
+      "value": "US$ 31,15",
+      "delta": "-6,37%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -126,7 +126,7 @@
       "severity": "normal",
       "icon": "currency",
       "source": "Janjômetro API",
-      "updatedAt": "2026-12-04T19:00:19.707830Z"
+      "updatedAt": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "interest",
@@ -1900,11 +1900,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 31.265,
+              "value": 31.15,
               "open": 31.4,
               "high": 31.535,
-              "low": 31.165,
-              "close": 31.265
+              "low": 31.07,
+              "close": 31.15
             }
           ]
         }
@@ -2783,11 +2783,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 171004.8125,
+              "value": 170284.4844,
               "open": 170695.1875,
               "high": 171915.7031,
-              "low": 170345.7188,
-              "close": 171004.8125
+              "low": 170157.7969,
+              "close": 170284.4844
             }
           ]
         }
@@ -3666,11 +3666,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 49039.5781,
-              "open": 52761.3203,
-              "high": 53490.8828,
-              "low": 48931.3906,
-              "close": 49039.5781
+              "value": 43336.3086,
+              "open": 45419.4102,
+              "high": 45419.4102,
+              "low": 41185.4102,
+              "close": 43336.3086
             }
           ]
         }
@@ -4549,11 +4549,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 279201.934,
-              "open": 293806.6882,
-              "high": 304544.9921,
-              "low": 272479.3417,
-              "close": 279201.934
+              "value": 246730.9394,
+              "open": 252922.5276,
+              "high": 258590.87,
+              "low": 229345.0752,
+              "close": 246730.9394
             }
           ]
         }
@@ -7233,17 +7233,17 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.661
+              "value": 13.663
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.74
+              "value": 13.755
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.8
+              "value": 13.815
             },
             {
               "date": "2030",
@@ -7263,12 +7263,12 @@
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 14.33
+              "value": 14.325
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 14.34
+              "value": 14.37
             },
             {
               "date": "2035",
@@ -7289,47 +7289,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.666
+              "value": 13.664
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.681
+              "value": 13.765
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.749
+              "value": 13.848
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 13.961
+              "value": 14.071
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 14.083
+              "value": 14.218
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 14.193
+              "value": 14.322
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 14.266
+              "value": 14.387
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 14.297
+              "value": 14.44
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 14.317
+              "value": 14.433
             }
           ]
         },
@@ -7697,42 +7697,42 @@
       "severity": "critical",
       "title": "Dívida Pública em Zona de Risco",
       "message": "Dívida bruta do governo geral em 83,70% do PIB. Acima da barreira de 80%, com trajetória de alta.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "at": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "alert-2",
       "severity": "warning",
       "title": "Juro Real Elevado",
       "message": "Juro real ex-post em 8,72%. Custo de carregamento da dívida pressiona o resultado fiscal.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "at": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "alert-3",
       "severity": "warning",
       "title": "Saída Líquida de Capital",
       "message": "Fluxo financeiro externo negativo em US$ 3,7 bi no mês. Pressão sobre o câmbio.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "at": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "alert-4",
       "severity": "warning",
       "title": "Inflação Acima da Meta",
       "message": "IPCA acumulado em 12 meses em 4,63%. Risco de reprecificação da curva de juros.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "at": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "alert-5",
       "severity": "warning",
       "title": "Estresse no Mercado Acionário",
-      "message": "EWZ -6,03% e IBOVESPA -4,12% no mês. Piora na percepção de risco.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "message": "EWZ -6,37% e IBOVESPA -4,52% no mês. Piora na percepção de risco.",
+      "at": "2026-12-05T18:45:20.796337Z"
     },
     {
       "id": "alert-6",
       "severity": "info",
       "title": "Sistema Iniciado",
       "message": "Monitoramento macro-financeiro carregado a partir da base pública.",
-      "at": "2026-12-04T19:00:19.707830Z"
+      "at": "2026-12-05T18:45:20.796337Z"
     }
   ],
   "news": [
@@ -7985,140 +7985,141 @@
   "sources": {
     "bcb-13762": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:20Z"
+      "updatedAt": "2026-12-05T18:45:21Z"
     },
     "bcb-13761": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:21Z"
+      "updatedAt": "2026-12-05T18:45:21Z"
     },
     "bcb-3698": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:22Z"
+      "updatedAt": "2026-12-05T18:45:22Z"
     },
     "bcb-433": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:22Z"
+      "updatedAt": "2026-12-05T18:45:22Z"
     },
     "bcb-13522": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:23Z"
+      "updatedAt": "2026-12-05T18:45:23Z"
     },
     "bcb-432": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:25Z"
+      "updatedAt": "2026-12-05T18:45:24Z"
     },
     "bcb-13961": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:27Z"
+      "updatedAt": "2026-12-05T18:45:24Z"
     },
     "bcb-4616": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:28Z"
+      "updatedAt": "2026-12-05T18:45:25Z"
     },
     "bcb-4606": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:29Z"
+      "updatedAt": "2026-12-05T18:45:25Z"
     },
     "bcb-1788": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:31Z"
+      "updatedAt": "2026-12-05T18:45:26Z"
     },
     "bcb-4380": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:32Z"
+      "updatedAt": "2026-12-05T18:45:26Z"
     },
     "bcb-5793": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:32Z"
+      "updatedAt": "2026-12-05T18:45:27Z"
     },
     "bcb-5727": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:33Z"
+      "updatedAt": "2026-12-05T18:45:27Z"
     },
     "bcb-7326": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:34Z"
+      "updatedAt": "2026-12-05T18:45:28Z"
     },
     "rfb-revenue": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:36Z"
+      "updatedAt": "2026-12-05T18:45:30Z"
     },
     "yahoo-EWZ": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:36Z"
+      "updatedAt": "2026-12-05T18:45:30Z"
     },
     "yahoo-BVSP": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:36Z"
+      "updatedAt": "2026-12-05T18:45:30Z"
     },
     "yahoo-BTC-USD": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:36Z"
+      "updatedAt": "2026-12-05T18:45:30Z"
     },
     "bcb-1": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:37Z"
+      "updatedAt": "2026-12-05T18:45:31Z"
     },
     "focus-ipca": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:38Z"
+      "updatedAt": "2026-12-05T18:45:32Z"
     },
     "focus-pib-total": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:39Z"
+      "updatedAt": "2026-12-05T18:45:33Z"
     },
     "b3-DI1F27": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:40Z"
+      "updatedAt": "2026-12-05T18:45:34Z"
     },
     "b3-DI1F28": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:40Z"
+      "updatedAt": "2026-12-05T18:45:34Z"
     },
     "b3-DI1F29": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:41Z"
+      "updatedAt": "2026-12-05T18:45:35Z"
     },
     "b3-DI1F30": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:41Z"
+      "updatedAt": "2026-12-05T18:45:36Z"
     },
     "b3-DI1F31": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:42Z"
+      "updatedAt": "2026-12-05T18:45:36Z"
     },
     "b3-DI1F32": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:42Z"
+      "updatedAt": "2026-12-05T18:45:37Z"
     },
     "b3-DI1F33": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:43Z"
+      "updatedAt": "2026-12-05T18:45:38Z"
     },
     "b3-DI1F34": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:43Z"
+      "updatedAt": "2026-12-05T18:45:38Z"
     },
     "b3-DI1F35": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:44Z"
+      "updatedAt": "2026-12-05T18:45:38Z"
     },
     "b3-IBOV": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:44Z"
+      "updatedAt": "2026-12-05T18:45:39Z"
     },
     "janjometro": {
       "status": "ok",
-      "updatedAt": "2026-12-04T19:00:45Z"
+      "updatedAt": "2026-12-05T18:45:40Z"
     },
     "impostometro": {
       "status": "stale",
       "updatedAt": "2026-11-12T18:14:34Z",
-      "error": "SSLError: HTTPSConnectionPool(host='impostometro.com.br', port=443): Max retries exceeded with url: /Contador/Brasil?dataInicial=01%2F01%2F2026&dataFinal=04%2F12%2F2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local is"
+      "error": "SSLError: HTTPSConnectionPool(host='impostometro.com.br', port=443): Max retries exceeded with url: /Contador/Brasil?dataInicial=01%2F01%2F2026&dataFinal=05%2F12%2F2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local is"
     },
     "news": {
-      "status": "ok",
-      "updatedAt": "2026-12-04T19:00:49Z"
+      "status": "stale",
+      "updatedAt": "2026-12-04T19:00:49Z",
+      "error": "ValueError: fiscal: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ajuste%20fiscal%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419; juros: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Copom%20OR%20Selic%20OR%20%22juros%20futuros%2"
     }
   }
 }
