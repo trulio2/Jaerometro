@@ -1,21 +1,21 @@
 {
   "key": "focus-pib-total",
-  "updatedAt": "2026-12-06T18:43:09Z",
+  "updatedAt": "2026-12-07T23:47:39Z",
   "value": [
     {
       "date": "2026",
       "label": "2026",
-      "value": 1.6952
+      "value": 1.7
     },
     {
       "date": "2027",
       "label": "2027",
-      "value": 0.8988
+      "value": 0.7061
     },
     {
       "date": "2028",
       "label": "2028",
-      "value": 1.7
+      "value": 1.6
     },
     {
       "date": "2029",
