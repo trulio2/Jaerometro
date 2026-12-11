@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:52:06.519440Z",
+  "generatedAt": "2026-12-11T03:21:46.907628Z",
   "metrics": [
     {
       "id": "debt",
@@ -76,8 +76,8 @@
       "id": "ibov",
       "label": "IBOVESPA",
       "description": "Índice da bolsa brasileira",
-      "value": "168.112 pts",
-      "delta": "-5,74%",
+      "value": "165.566 pts",
+      "delta": "-7,17%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -90,8 +90,8 @@
       "id": "ewz",
       "label": "EWZ",
       "description": "ETF Brasil em Nova York",
-      "value": "US$ 31,18",
-      "delta": "-6,28%",
+      "value": "US$ 30,16",
+      "delta": "-9,35%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -126,7 +126,7 @@
       "severity": "normal",
       "icon": "currency",
       "source": "Janjômetro API",
-      "updatedAt": "2026-12-10T00:52:06.519440Z"
+      "updatedAt": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "interest",
@@ -1017,11 +1017,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 5.6853,
+              "value": 5.7344,
               "open": 5.5686,
               "high": 5.7726,
               "low": 5.5686,
-              "close": 5.6853
+              "close": 5.7344
             }
           ]
         }
@@ -1900,11 +1900,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 31.18,
-              "open": 31.05,
-              "high": 31.3751,
-              "low": 30.77,
-              "close": 31.18
+              "value": 30.16,
+              "open": 30.63,
+              "high": 30.715,
+              "low": 30.07,
+              "close": 30.16
             }
           ]
         }
@@ -2783,11 +2783,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 168112.3281,
-              "open": 167726.1719,
-              "high": 169547.9531,
-              "low": 167039.4531,
-              "close": 168112.3281
+              "value": 165566.4375,
+              "open": 165566.4375,
+              "high": 165566.4375,
+              "low": 165566.4375,
+              "close": 165566.4375
             }
           ]
         }
@@ -3666,11 +3666,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 49829.0781,
-              "open": 50426.25,
-              "high": 50426.25,
-              "low": 49839.9414,
-              "close": 49829.0781
+              "value": 46502.4219,
+              "open": 46875.6094,
+              "high": 47393.3438,
+              "low": 46468.5234,
+              "close": 46502.4219
             }
           ]
         }
@@ -4549,11 +4549,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 283293.2577,
-              "open": 280803.6157,
-              "high": 291090.5708,
-              "low": 277538.6977,
-              "close": 283293.2577
+              "value": 266663.4881,
+              "open": 261031.5185,
+              "high": 273582.8164,
+              "low": 258764.6194,
+              "close": 266663.4881
             }
           ]
         }
@@ -7223,7 +7223,7 @@
       "series": [
         {
           "id": "di-curve-today",
-          "label": "Sessão 09/12",
+          "label": "Sessão 10/12",
           "color": "#ff4d5e",
           "axis": "left",
           "type": "area",
@@ -7238,42 +7238,42 @@
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.68
+              "value": 13.74
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.775
+              "value": 13.82
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 13.995
+              "value": 14.02
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 14.12
+              "value": 14.145
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 14.235
+              "value": 14.28
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 14.29
+              "value": 14.35
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 14.33
+              "value": 14.395
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 14.345
+              "value": 14.41
             }
           ]
         },
@@ -7289,47 +7289,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.659
+              "value": 13.653
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.744
+              "value": 13.745
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.852
+              "value": 13.83
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 14.057
+              "value": 14.026
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 14.182
+              "value": 14.152
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 14.296
+              "value": 14.268
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 14.369
+              "value": 14.348
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 14.409
+              "value": 14.386
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 14.426
+              "value": 14.41
             }
           ]
         },
@@ -7345,47 +7345,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.658
+              "value": 13.665
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 14.175
+              "value": 14.21
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 14.54
+              "value": 14.63
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 14.74
+              "value": 14.845
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 14.825
+              "value": 14.94
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 14.905
+              "value": 15.015
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 14.95
+              "value": 15.065
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 14.96
+              "value": 15.07
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 14.95
+              "value": 15.055
             }
           ]
         }
@@ -7555,6 +7555,11 @@
               "date": "2026-12-09",
               "label": "09/12",
               "value": 14.235
+            },
+            {
+              "date": "2026-12-10",
+              "label": "10/12",
+              "value": 14.28
             }
           ]
         },
@@ -7715,6 +7720,11 @@
               "date": "2026-12-09",
               "label": "09/12",
               "value": 14.345
+            },
+            {
+              "date": "2026-12-10",
+              "label": "10/12",
+              "value": 14.41
             }
           ]
         }
@@ -7727,284 +7737,284 @@
       "severity": "critical",
       "title": "Dívida Pública em Zona de Risco",
       "message": "Dívida bruta do governo geral em 83,70% do PIB. Acima da barreira de 80%, com trajetória de alta.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "at": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "alert-2",
       "severity": "warning",
       "title": "Juro Real Elevado",
       "message": "Juro real ex-post em 8,72%. Custo de carregamento da dívida pressiona o resultado fiscal.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "at": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "alert-3",
       "severity": "warning",
       "title": "Saída Líquida de Capital",
       "message": "Fluxo financeiro externo negativo em US$ 3,7 bi no mês. Pressão sobre o câmbio.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "at": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "alert-4",
       "severity": "warning",
       "title": "Inflação Acima da Meta",
       "message": "IPCA acumulado em 12 meses em 4,63%. Risco de reprecificação da curva de juros.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "at": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "alert-5",
       "severity": "warning",
       "title": "Estresse no Mercado Acionário",
-      "message": "EWZ -6,28% e IBOVESPA -5,74% no mês. Piora na percepção de risco.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "message": "EWZ -9,35% e IBOVESPA -7,17% no mês. Piora na percepção de risco.",
+      "at": "2026-12-11T03:21:46.907628Z"
     },
     {
       "id": "alert-6",
       "severity": "info",
       "title": "Sistema Iniciado",
       "message": "Monitoramento macro-financeiro carregado a partir da base pública.",
-      "at": "2026-12-10T00:52:06.519440Z"
+      "at": "2026-12-11T03:21:46.907628Z"
     }
   ],
   "news": [
     {
-      "id": "8be639efa697",
-      "title": "Decisão do Copom era esperada, mas inflação preocupa, diz Rafaela Vitoria",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUFBcGNGWW5ra0hrZEdVNkdFOEVWOXFfMkpQZVU3SU5NaFBRX1NYbVlHSUQwZVR6SXZQNUlWVjdiSFlGMk9xbzhFc3NndzBZbXJocnFJZjg2cUlpQVV6OWFLNThqWVdNbUV1UmV3bHBwQkk0TFRFZnNTUS1BdXNwM2dKVU4tc1ZoZy12NUlvUkMxbDFhWE1DSU9tZmxldktYVkRwanVRY195TVRYckFj?oc=5",
-      "publishedAt": "2026-12-10T00:36:50Z",
+      "id": "a73585b9e097",
+      "title": "CHAMA O NERY | O avanço da inflação tem sido uma grande preocupação global desde a pandemia. De lá para cá, o mundo entrou numa onda de elevação dos juros para conter o aumento dos preços, que dura até hoje. Mas quem tem hoje a maior inflaçã",
+      "source": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hVEpmbmZXS0lwMEljMVc2NUVrckRvLVF2akJ0TDU1cnJDNzFaM1ZCaUwtZmpFQ3JheXpqeVNCR1lOZW1VZnRWQ00tbWZ0a1cwenotYUt3?oc=5",
+      "publishedAt": "2026-12-11T03:11:43Z",
       "topic": "Inflação"
     },
     {
-      "id": "aa65fa9109bd",
-      "title": "Relator defende taxar plataformas digitais como parte de ajuste fiscal maior; acompanhe",
-      "source": "Portal da Câmara dos Deputados",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDN6UGZLVHVIUFlMR0tZOTJ2SEFKbmJYTEEzQmxOM3RIR0c5X1Jmd1lZQW5RekRXa1ROSEVSdXdBRDcya3RkVFZqTGxaTFlLSVg5S2U3dVpVVGFvZENJMW5lbXNlRnhzakt3YXV3ZHU5UGVBM1NBZmVzYW9LWXZFV0I2V0o5Vll0SXZPYjNpbUtKd1M2RFNaUEFxckE3VFZlT1R1UDUxc2JlcUlqSW9LSGIwT29OMEc2bG94VnVLLWtydG95Ymdfbg?oc=5",
-      "publishedAt": "2026-12-10T00:31:00Z",
+      "id": "8478c1f40a56",
+      "title": "PEC do ajuste fiscal: veja como votou cada deputado e partido",
+      "source": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0gwZkppbE9tT0xPLXlxV2tELTBaa1FTLXp5YXk4VFBMWjNLZl9hRGJMWFRWU1V6MGNJUzAtYi1DMk5WeUJvcGRvR2JNMXEzU3ZQMWxpbmVKS2hnU2RtRW1YNXdPNEZPZGk4bkM5MW5WdW41c0cxZ29oa282N0EtRENhQmlOZ05mOXFDVDYyZ3B6WVVRM0RzMmRHbDRMaGRuLVlHb3BwMXpGNTQ0MExBT2g5ZDNyUU9IRjJn0gHKAUFVX3lxTE5LM0k3Y3VxTnFudG1Fa0NWY3N0OGlyUHgzaGN6S3QzbV9TcjJ1WmI0LV83RVBaTHdIeTRfNjFTbWt0NnVWdXo1VXU0aXVxMVZlVTlyNjhRNnRscDdJQURnNEhRNmIzeTBCQjh6alh5Ym9SLTN0Uy1WblFXUWhuUU9FWU9iOHc5djZURjFxejFZU3Z6SE1DSV9rQUVvbHE0YVdnTU5KZWdKeFhGVkFnQy1JT0dsQVZNQ0VjMHRqeXExVUxjR3dtbnFxRnc?oc=5",
+      "publishedAt": "2026-12-11T02:30:03Z",
       "topic": "Fiscal"
     },
     {
-      "id": "b78ed2b813ab",
-      "title": "Especialistas dizem que decisão do Copom “já era esperada”",
-      "source": "Poder360",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjhSLS0xVmlSdWl2LTdKbXlTeXE4NDZseVJnQ0dfRWV4dmprOFVCcHhTUGczc2tGVTNQYUNPbGsySm1ZRWNkY0dldVRTX3llWHo1WVp3RTNsTnJzLXc5UU9jWjRpUVY3a0pzNWlpM3lpZFVldkNScGZYR3Y4a1Y1cU1xVUs1QVJoZlBiRm00Q05GMHlETlM3ZzdFWW9MX2tQUGc?oc=5",
-      "publishedAt": "2026-12-10T00:29:36Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "7b6e9778f9e3",
-      "title": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEZZUjVXUXp2NjRoZkhackY4eXd4VzJ0aHkyLWEtTEdGUHF1Z1BKR1hxeEY4NFBOSm9aUHlSX1E0UmJ2eWNwMldEcWQzT2VpVjROYVdJRENWank4M0FxSGxvZ1ZuMlZNS090TTR0Q015dmI4Z2VVM2FtWFhGZ0UyeC00TjZPUlMydVRWY3JGbHE5bDJzcXh5UG1GTFJVNVcyRUU5Zkt2RDZCVGx0MEVyOUp0Yk00T2N2T2RHTnBiY3FieVpBNlU4?oc=5",
-      "publishedAt": "2026-12-10T00:28:00Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "25ff8e190293",
-      "title": "Copom cita incertezas mantém juros básicos em 13,75% ao ano",
-      "source": "OpiniãoCE",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXMzeXRfZk1rOVE4dVVKRVJiQklYZW9teW8za0psRVYwVDQ5STZrNFJJSkVlRk5pVGtvTzl1eGhsbGJxMHFWbWp6eUhnRXloRU5QVXF0MkxOeG5Oc2VuWUowTU1MdWJ3N2ZzdWc1MTNYdWFKby1faFZqVTUxejNaMTZzWC1CN0VCWXMwZFo4Z0tWQlhpR0E1Z0drNHJJczJMYTNTak1mSEhmdHc?oc=5",
-      "publishedAt": "2026-12-10T00:16:05Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "a4121b2b84c7",
-      "title": "PEC do ajuste limita alta de despesa a 1,8% a todos os Poderes e trava gasto com servidores na inflação quando a dívida subir",
-      "source": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQzlJdFFPLWhRdmk0a2NzOG1RUF83Q3RlV0hZRHluMGNJaFNObWxSQi1JY2NlbzQ4SnZqcWRkdTVYYm9oZ3AyNDl6UndlY01tQTdvSEhBVmx4NTVWQUJERFdtaXdZTU1GR3AyNjhiZTJLanBDY1JweTk0UTlaX1VqQVRzejJWMm5FNjkwUHhnTEpfVUd0cFJvcXh5Q0RJSHJFWW0ybWZfQl9EeC1GR1lUV0RydVVQRkwyWHZ6eFVxVTU2UjVxcVdEMF9QMnhRUdIB3AFBVV95cUxQQ2stc05WUEx5ZGJkRDFIejFLNDRYeTFUOXJ5NUtJZXU1S3RLcEZ1ZUt3OFF0VWFfdWVpbG5LdzNNNmNLZ0dGdWtMRFBWQ090TUZzWlZyWjZwUnBiXzA0RW9oVzJuUEI0UEJjME5oWXp3SFRUUjRfd3NOcVFkUzAxMjNxTHp5dlJHcURCOG1fMkRGQlNrOGFqRVdIWDR2ZVlBSjB1SEZFMHlWeDBsd2pqeGVOdmthXy1Ua0JVZ3dSeXRuUWp2M0R5cERxOXZUeWpFOXZHRmZ6MUwzei1C?oc=5",
-      "publishedAt": "2026-12-09T23:51:20Z",
-      "topic": "Inflação"
-    },
-    {
-      "id": "8a3d1f13ebc1",
-      "title": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
+      "id": "aa0974e5c11a",
+      "title": "O que a Folha pensa: Brasil fica encurralado entre os riscos de recessão e inflação",
       "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNGUzbzB1RG96cWVpS3FYMGhua0o5YzZxOHBOQ05HUWNhWk9Kam9rY0M0azdHY1FxVW5xREEzRDBJbkNsZEpkUG5oSDhlYzljTzJ2NU5zLTUzZlZLWHBicWx5VmZUdmg0U29Fd0EzbGpuNUVrT0x4azdReDJFVjdld3JxaVRkOFJFS2JpQzk3X3YzV2dXeE1OcDhrbVIxYmYwcmNIUWtzczJaQlV2TUV4TFE0Rzd6R2dXV3o0Zi1UUVBNOXU4c3JQVlZTMlk1eGo0a1c1TXRaM0xFTzhSUkRUc1hMMzIzZW9LTWNxOQ?oc=5",
-      "publishedAt": "2026-12-09T23:42:00Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "788a45040ad6",
-      "title": "Copom mantém Selic em 13,75% pela segunda vez seguida e eleva projeção de inflação para 2028",
-      "source": "A Crítica de Campo Grande",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVdlZzVpMFBHQ0ZSU1o4UlNKTDVLUk1ZWVg4clNFUVpYSGhMNVY1dUhGX1VfMnZUTEFfbEMxVUo5czNjcC0yVzFlTXQ2dFF1T25Db2Z2cjJqM1hSSlF5SWRpZjVFalNJSkNndG4xT2lNV1loeEVEWjh3VnJnVU50OUtpemxtY2RLMHpv?oc=5",
-      "publishedAt": "2026-12-09T23:36:00Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "5618c1ab8793",
-      "title": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
-      "source": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
-      "publishedAt": "2026-12-09T23:34:36Z",
-      "topic": "Juros"
-    },
-    {
-      "id": "ba81202181bb",
-      "title": "Frente da Educação cobra garantias ao ensino no ajuste fiscal",
-      "source": "Congresso em Foco",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODRyWnhmTzV1N09rRGhuUUFialVsZE1GMkJCOGNERHVEeUV1VE9sNXp5TXZqamU1Z3Nta1JBOU9rSFVqclZwUThKdnZJUXJRekNyVmJLNFMzT3NIUkxUN3lxT2xKWkwtd1ZHZktLNkxESWp4Y2lNV1RyU0I0NXFST0JoVnktX096dVBwbV8zSXlLZlpsUDlHcnJuSm51UnZ5M3FWMGdDbjQ4Q2FFQWdqMw?oc=5",
-      "publishedAt": "2026-12-09T23:04:30Z",
-      "topic": "Fiscal"
-    },
-    {
-      "id": "6f7d76223868",
-      "title": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI",
-      "source": "Agência de Notícias da Indústria",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZTNKZVpwYW10LTdfWW9rRE9DZS1BbTYtYzNTNU05cGtDSkwxczI0b293SWx4THJySG00akY2Y3BMcThpcFAwNmpnU2hsbjB1cnZsUFZXRkZ5NXlQWmlDMUxIaWRzVDhsdUtBRzR1SEdJWkEzcERfUG1GWDNLU1duRjNQaFBxa1h5eU5uWWVVZThRWnFHcDlnaVBkd2tnZm9fQ1VOTjlIdjdUNkx2bUg0UHdwU0tBYi1RWllfazljWmFCcUU0QlYzTXNHTTQ?oc=5",
-      "publishedAt": "2026-12-09T23:00:53Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTRNdlFTWHF1eDMzdWdmX0lLOHc1UVJoQVRyTFdHX3FfU1M2NlZ5eG5VZWNqLUswQjZlMDdibmtVaGIzUXl3Q0FrMU5fNTdrSW5oZmVfdFloV25sOTY2VXdnMWY4OVJhUl9sQy1vWXU3dWo5Zjl1OTJUSUtjblNlRE10RVlCRlJyRTUzS3oxXzFGc3RKQmhORUEzS2x0SlJkVGo0em9QUDFOejhGYUpnZ0U0OFY?oc=5",
+      "publishedAt": "2026-12-11T01:00:00Z",
       "topic": "Inflação"
     },
     {
-      "id": "33e1b8c9be37",
-      "title": "Ajuste fiscal: Câmara discute projeto que eleva receitas",
-      "source": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTi1Xc2NCVFp0Y2xKRmVTeWl6bE1tLU1GdTRzVkVoZFMzX1ptWjdaM1owOENpNWVSVmNOWklmdmFuckVvekVCY2EtbVJuWmlPSWQxZWhEbTJLUm9iTGotMjV0UW1IWlhyRVhUNkZrUFlGZ1FORHZWQjFsanRMS0toUGhobS1CZWFreDgtMEV3d2RTVHo1TDBYbmgzbWM2SEhrNkdabzY5dlEwbVJ6cGxNNDBRNjHSAcMBQVVfeXFMTlg4ZHN0Z2Q3Wm53MHk3NElrbzVtaGRPbmJDeVJPbTB6WW5sdnVRdlQ5RVllV3VkclkxVk83X0c2UlI1cFViMUVjdUhoeXlFWWdmRFJ6TVcyN2pkSWZvcS03OGd2U1ZCZEdFVjNIYXpzcjE4VEM2aXVXRE5kbEhmQUZ3VDkxcUFTS2J5WUZzYmxEUlZrTnF0TGVZUUJpZndGd18tRHVxWEdncUNwaHp3MDc2UVRiRS1yLWVMYXVybDhpdU9V?oc=5",
-      "publishedAt": "2026-12-09T22:49:11Z",
-      "topic": "Fiscal"
-    },
-    {
-      "id": "a2d2fa13114d",
-      "title": "Ibovespa encerra série de seis quedas, e dólar cai com avanço do pacote fiscal",
+      "id": "51f0e1e115fa",
+      "title": "Ibovespa cai 1,51% com pressão fiscal e temor de juros altos nos EUA; dólar vai a R$ 5,78",
       "source": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NQ3UzMjZmY2ptTkxxbXNpY1Z2bGtjSDh5RGJXREhQNDR2a2dwb2J2NnNjV2NxMDFKSWFsRVNRaklvLUlFdmQ2NEc5ME5QVjRQaExMZzk3ZlNfSzBYdDJFRGx2Zklqd2RNeWZB?oc=5",
-      "publishedAt": "2026-12-09T22:47:42Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+      "publishedAt": "2026-12-11T00:56:28Z",
       "topic": "Mercado"
     },
     {
-      "id": "8b711cb7a577",
-      "title": "Selic fica em 13,75% e BC passa a prever inflação de 5,5% em 2026, acima do teto",
-      "source": "Movimento Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlFRaTFrWTJ1MUl2RmJqRzBVMHdQZWpsX0t1NUhlYWZOY2lLX2Z4MDAwTWJCNVRkc01Mdk9MSXlJbnN6amdTYlZCZEZ3dGNzZmRxSHJUWGtwX1pJa29tUkFfMTFjZWhZSjVSWGJVc2RraUtWNXpBXzJSWklUek45bXlYdHl4Yk1fOXpDMURzOU9BcFlVUWJacnpUTEIwTVJVNzZOMlJvYWNBTk9IRE8wMHByNlkyMjdaZnd6b2w5bzdLeVM3azliWERjM2VSZk04?oc=5",
-      "publishedAt": "2026-12-09T22:47:03Z",
-      "topic": "Inflação"
+      "id": "e01bfa6bbd69",
+      "title": "Dólar sobe 1,69% e fecha a R$ 5,78 em meio à cautela nos mercados",
+      "source": "Brasil 61",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXBUS1htMDRYNFFsdmMxSk12czdRUWRMSUkwTlZMWTBQeFM3VHRhU19DeFVYUTFxclZQQURTSi1tUFNrZ2xuMWNVa1RHZzFtRTBHTXF3OHUwNGI4dWtnMGRzTXNVaHRmMHp1QXk0LWoyR1cwNUpxOGlSRDdpZ3ZWbWx6amYxOVpiWHRyMTdON3gxTWZJTUxUU19JOHBVT0XSAaQBQVVfeXFMUGU0Z2RFakFMTHQwUjZjWWIyWFZMZGR1alFfdzlQM05HUHNpX2FtaktEcWhIcmhESk5wS3FCdmNpNEkyUHFoNE81cmFDekFKQ2JVems4bTVGblpKWkZ4UzNzUnNXNVhpa1M5bzRIaUt3dHJkQjBkdTNrM0xfWmUxZ1lCUFZBTEYwejdWTkJKVk4wXzlVVmNHSVBMUURDSDZHYWNJNnA?oc=5",
+      "publishedAt": "2026-12-11T00:45:00Z",
+      "topic": "Câmbio"
     },
     {
-      "id": "5d1f7903a142",
-      "title": "BC atribui alta na projeção do IPCA para o 2º trimestre de 2028 à incorporação de choques de oferta",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQTJkRnp3WlB1YjN3MkJzUDhzcVNtaFBjNGdiU2NTNURfQ3NTakFSLXBlZkFzWVc4VWZKbWZ1ZUVISzgySTlWa2JwWGlPbzV6Q2RDMnRiOUFqUjRadk1TWEJmMmMtMVdMMDRBeWtyN014cjUxNXkzY3VLZThRS240M3ZhUmJ3S0VhNDU5bjN2bjlUQkVIMERnYmlUaGRYNm9GUl9GYkNnUzJhS3BweF9LR2lyTmNRNm10UF9wNWxBYVM3SXU2Yi1LTzI2VUtQck0?oc=5",
-      "publishedAt": "2026-12-09T22:47:00Z",
-      "topic": "Inflação"
+      "id": "81baaacfe4ac",
+      "title": "Câmara começa a analisar PEC do ajuste fiscal",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEZQeVRjZURuRHNkeEV3U3YzODZyeHd3UVJRS2ZMZWRZc01NQm5MSmhiMy1jcEt1cG1JU0J0NDl1ZkFpOWFvN1JubHlJWHVaSU4xcWh2bW9hTVZQQWRodFVuTXptZ05nZjNJeTl6dTRUNFd3OTVualBEaVI5SDRfTUxtTDRaTWhUbGpTVmRwMGhLRE1Ca1BsYUNQZVotNnFqM25N?oc=5",
+      "publishedAt": "2026-12-11T00:39:00Z",
+      "topic": "Fiscal"
     },
     {
-      "id": "9d22ea2576fa",
-      "title": "Copom mantém assimetria altista no balanço de riscos para a inflação",
+      "id": "123067c30350",
+      "title": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
+      "source": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUW5Xc01NMWJ2dDZINkU3enRlT2VFQVc4SHYxRHFBWGswNWxhVk56R0oxNF84SXJDbHcxZ0lFbnZIR2Z3SWs3N3RjbjJfSG04X3RRcmxqUkV1VkJ3TEtpOWtyWS1NX2NLSmZ6bXdMQktaeXJwd0VLWEdaVlJCR29xVkZuU19aZ0x6ZU1ycmVLZ0xUVkVCYlFrbUhneWdTVnRmTXBzLWZGVVM5MTljc1YxcWl4R1l5Rk1pRElrdjVDbVZxbE9pa2c?oc=5",
+      "publishedAt": "2026-12-11T00:31:00Z",
+      "topic": "Fiscal"
+    },
+    {
+      "id": "32c3dcd84be4",
+      "title": "FIIs mais queridos pelos investidores têm dividendos maiores que Selic a 13,75%? Veja o retorno",
+      "source": "Investidor10",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkFWcndFT2NmMkdHMDNWWno5YUc0WFdIckZLUzVTNDQwWTY1NC02QkVWU3JzSWZWeEZIVFpRenpHTkdMY0xsbE9kRl9SVms3YXdsTTRTdjl2T1VwUjVvSTRJNkFQdm1fanNZdXlUSWdqREtwZVJVOG92Z0JYd2U2a2lwR0pRRE52c0F2NkhMbkN3WklabmxRcW1rVmpMeTRiUlMzUkVrOVdFR1FtVUw5OGNYUThqY1hRTmxGd1hxRFJ4bGRSQVctOEgtZXhDRFBZM3F1N2RXTkppUdIB2gFBVV95cUxQWkFWcndFT2NmMkdHMDNWWno5YUc0WFdIckZLUzVTNDQwWTY1NC02QkVWU3JzSWZWeEZIVFpRenpHTkdMY0xsbE9kRl9SVms3YXdsTTRTdjl2T1VwUjVvSTRJNkFQdm1fanNZdXlUSWdqREtwZVJVOG92Z0JYd2U2a2lwR0pRRE52c0F2NkhMbkN3WklabmxRcW1rVmpMeTRiUlMzUkVrOVdFR1FtVUw5OGNYUThqY1hRTmxGd1hxRFJ4bGRSQVctOEgtZXhDRFBZM3F1N2RXTkppUQ?oc=5",
+      "publishedAt": "2026-12-11T00:13:00Z",
+      "topic": "Juros"
+    },
+    {
+      "id": "72c45dd1921b",
+      "title": "Como os vapes brotaram no debate sobre ajuste fiscal",
+      "source": "Nexo Jornal",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa2lyWTBVbkxsZGUyR3l1SlR6S1RheFFrR2hNZUhYbEF3MUY0VkxkMXZSSEZnLV96QnFJbndXZkNOeHlDNDR0YlRGOWg2N0ZaSGFobVN4SmdRVXpWOHBKNDZrcHZYRElObTh3UDZ6cUFlWXBVNjcxbkVuTHdTRUlTV2Y3MXZ0LUM3UmtLRFU5aVo5UjdqU2ZYYU9JM1IwRzBXVVFPdWpOTHNndVFnOGtlTGljeWZnZE0?oc=5",
+      "publishedAt": "2026-12-11T00:05:54Z",
+      "topic": "Fiscal"
+    },
+    {
+      "id": "26ba6056b42f",
+      "title": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
+      "source": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnFvS3JBdjdwY2Uzakp5VUU0M2g3SUtDbmdVTXhCZlRqUnZOUVhTT3hoM3Z5aDJ4aG5oZDVPYnMwdmFmY2Q5WkdSYzh6QlotVXFFZlFYRi12TzlqemhMTHRub0Uzd2VHTWhfNFc1UUs0VE8xY2JuOWNsNFR4NlJINzRSNWd3R2xyTTdoUG1ITno3TEl4UHBzb183bkU1aVdQb0E3NFJwcXc1SVM4?oc=5",
+      "publishedAt": "2026-12-10T23:54:00Z",
+      "topic": "Fiscal"
+    },
+    {
+      "id": "c0523bd8144c",
+      "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnJTYXdxdnBNN2VIVmxqbUJMYWlrWTBaRFpYMUR2MVZ0cHRXc2VSSTRBZzFoWE1JazdWdlRkTzN6b1EyaU5FbGZvRkhzN2M1OWJWcjVOVHFldF90YmJpcTAtSW4zWG5XdUczQUlNSWVHblZkb1paYktKalItNWFLSEZDUkE0UklNTE1mR0ZyVVN1SlhQMjdRSVAyTGdNVTVETFdma2FRaTVnckdMVTA2Yi1BdFc0VU41STloNnprQ3RWQQ?oc=5",
+      "publishedAt": "2026-12-10T23:15:00Z",
+      "topic": "Câmbio"
+    },
+    {
+      "id": "38137ea9c4c4",
+      "title": "BC mantém juros em 13,75% e Galípolo termina mais um ano dando prejuízos ao país",
+      "source": "Sinpro-DF",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3dLWGpmeDE1LVluRlVCQk9FTnkzcFljOExkaEFOalppamVOb0p2OWRBcGpVODYtMk9veDhBbmJubEdocFRHcUdCWTVGRVBXbVhpaEwzX1R6M2ZxblVvXzNGa3hkV1NaaGxyRDJITkxfVHFkY0FONXFsbTN3OFROZ05MVkN4TzdmeHRGa2VwcmpSX21uU09TTmNiZDB1WDJ1Ukc2Sk5Yekc5YTQ?oc=5",
+      "publishedAt": "2026-12-10T22:50:58Z",
+      "topic": "Juros"
+    },
+    {
+      "id": "90d3ccbae9b8",
+      "title": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
+      "source": "Portal da Câmara dos Deputados",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNkhrQnBjdlpRNEJsM3YyV2IzWmhTM18ya1pVT2poSlhHVXFBa2lTd1dhbVBPRGJXOHJUUzloLXBuOHNYcDFWU2JMS2Fxb0ZPV1d1STR2Z3BUYk1xN1JuMUJ5RU1QTDNNdnhfa0p1MXJpN3Y1Q2JGdXBUdVZzNXU1amVHY1lCQ2hzbzFMcm9weXNTN1ptak5FbHprOFZCUFhYVFRtcnY2TF9YMVVhak04eElrZXljZGVBSElRenJJaDJQQWt3UGZRag?oc=5",
+      "publishedAt": "2026-12-10T22:50:00Z",
+      "topic": "Fiscal"
+    },
+    {
+      "id": "61bc9cade4bb",
+      "title": "Juros futuros fecham perto da estabilidade após decisões do Fed e do Copom",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXZKdERVMkJYT0VESEZmamVaSk9jc2JjRTdGc082d193Ni16UXRkNEE5UjFzTG1WV3pDVWUxejc4dGloZmNMS0t2ZktZM3pjUmEwSUJUNU9YVktCNXZSRmhnUjZEWVRJWkhoOFJxWTliSUpvbWI0N2NNZjVSb09wVnJYTXFPTTdHXzlJNWFTTDZYZ0g2eTNXRDlzVEtyaGc0cmF2QXkxc3FhNEN6dVV2REp6WWoyWDF4RU1QbGJWbWtMTWFrWUE?oc=5",
+      "publishedAt": "2026-12-10T22:45:15Z",
+      "topic": "Juros"
+    },
+    {
+      "id": "0efb8e9fba35",
+      "title": "Ibovespa cai 1,51% e dólar sobe a R$ 5,78 com ajuste fiscal enfraquecido no Senado",
+      "source": "Gazeta do Povo",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbE4wOWRHTmZpd1NkTXNIR2thTGpkZ0NfbldoSDJnd28xTjAxdEhpbkRQai1qeFJwVmxLUFJwZVE2OG4wTlFtSjNKbkVZNktPSTV1QVVjOE9rYTh4SVJUSmpZVmU2OW9XbG1GUlAzQTJKR3ZkSUdIMi1Za3RzMDc4cjFtSjJhMDNNMVpSZVB0c19ybE9IaUZ6ZjJWZ1V6cHA4cmZsWXZvZFpjR3cwQVdBYzd0TlNaN3pDNWNKSg?oc=5",
+      "publishedAt": "2026-12-10T22:30:00Z",
+      "topic": "Câmbio"
+    },
+    {
+      "id": "1051c6ff99a4",
+      "title": "Sob pressão: Ibovespa cai 1% com tropeço em pacote fiscal ‘diluído’ e tombo de Wall Street",
+      "source": "Seu Dinheiro",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0NxZmR2MTZSMmdkbkNqNFV6QzdkMHBLanhrUGM4TXdrSFI5ZklqanZvQmJJWW1VREU2VkxQbFFzazRQMFNlZ1c5WUp1OFZBTWRwT2EwdVR2WG9BeHNyYkc1NWZaQ1V3V1lkUVlxY2RmLTA1MjNCcVZFZXhLRm1GTTJ6WVZsR2pLUHdMYmlpSlRSNzRRV2YwT3JoUGJyT19ScmhJamMxT3A0bmVsa1N2bVROS21LRXRGYmN3ZmVGbFBjc0dVY2ZWbG9UY1o?oc=5",
+      "publishedAt": "2026-12-10T22:21:56Z",
+      "topic": "Mercado"
+    },
+    {
+      "id": "d15a121c8ec7",
+      "title": "Ibovespa cai 1,51% e dólar dispara a R$ 5,78 com pacote fiscal",
+      "source": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDBuSVZwMm52RlIxVjJ5MmpCUWxwbUtldGQ4WWNqeW5hM05tWE5WRkYxYzN6bVhyc3FfLUJNNGlvYzd4MFBTWEgtSGJfWWRkekhjLTVvdVFNYTM0MlJpWUE3dHVrMlptTWRoS2w2X3QyaHFSRFhjQ3l5dlRrVlNTbDB1XzdkSURrcE56YmdQNTdGcER2Sk9pdXJJd0t3b083OUZyUExoRQ?oc=5",
+      "publishedAt": "2026-12-10T22:06:35Z",
+      "topic": "Mercado"
+    },
+    {
+      "id": "373a49164fca",
+      "title": "Ibovespa cai 1,51% e se aproxima de suporte; dólar salta a R$ 5,78",
+      "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdkJPOGFFLUZYVWI2YldiQ0Y1a1p5LWV3cmJZNG85WEhmUXF0Q05YVzBqekhhaVpZTDZVOXBXamRUUHFnYzVxUElEOVN4UDdNdnk4Xzl4Y2Z2N2o5ay1GOWN6ZkNUcmpBME1iUFJXX2t3VXF2alhQdjZ2clhGYjlaUHhfNFljcGlkNnhBN3dGbmJzNmpTM2E5ZHpHVjlad2Rnbjdtc2g1QjRFXzkxVnh5WE9pOU41amt6?oc=5",
+      "publishedAt": "2026-12-10T21:57:00Z",
+      "topic": "Câmbio"
+    },
+    {
+      "id": "d65a358392b8",
+      "title": "Expectativa de juro alto nos EUA e quadro fiscal no Brasil derrubam Ibovespa",
+      "source": "UOL Economia",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZVBsWUw4RnRrZHdXMUFSNjg1NGFib1doMDlPUkhXWFhkX25zd3J4RW10OTBidzM1LVVKajA5aHhabmY0aV8tUHZHYjhUNWdreVBmeDBqcWs1eGk4Zl9qV0VHeXFZUjFTZ2h6b183SjhRQlNuQU91U1NnLWVYWFl3NHNoNnVBV000NEFTLVl1Y2l0bTJJN0EzcG8yRzRTRVdNX0RBZ3pIUG5NWDdJdmpfUENxUENIM3pEMmFHSXdJNXlvMS1kUXZnSWFscU0wQURObUQyd3RnSmxZdDZaaHc?oc=5",
+      "publishedAt": "2026-12-10T21:38:00Z",
+      "topic": "Mercado"
+    },
+    {
+      "id": "530db9dcb65c",
+      "title": "Juros futuros fecham com leve queda após decisão do Copom",
       "source": "Canal Rural",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTl9GVG00ZDdGSXdrSXJLYkI4cXRIVllBem8yZllsdzRwek9BTEtsaHBJYVNOcTNGcURPcUtScm9Odk9CU1M1V3pSWjVScjFZN3RkaDNUcERpWFVUTnZIa0hoNzNVcG5RQ3ZfOFRfSkRySHBLV01RUExoR1NueDhJbno3RkVaOFk3UVZhalRPdnFSS0NmbUxrU21ZU2lYTXpuMEdudlU5aUx1UzYw?oc=5",
-      "publishedAt": "2026-12-09T22:42:11Z",
-      "topic": "Inflação"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjE5ZTg3SmpNdmxoaWtCQ0plNFpwZjN3NWw3YnY3ME9UUDlhc2FwaWJON3FzWk9jdDVqUFZCWmk0OUtTSVJwckt1ekY3TjR2NUxwTEg0bHQ4NVRKVkI5RmVGVTB0MjBVbXN2dFQ1ZzhSQWFXMGRDZnVuZlVWU0N0eWtBZ3V6VlU2azhKdm81UE1iR0hEMDJ5OWtKal9QQQ?oc=5",
+      "publishedAt": "2026-12-10T21:37:50Z",
+      "topic": "Juros"
     },
     {
-      "id": "a0a178b708db",
-      "title": "Ibovespa hoje: bolsa sobe 0,23% e encerra seis quedas após decisão do Fed",
-      "source": "ADVFN",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMWpnRHdJZWs2ODMwNUZzanJTcHpCTlhlS3lqNzdZRUk4M0UzMU9rcTBaa3pmWXhzMTlVUjdqemJaZXpRcjBhR0dWbU9ZcFVYa2paQ1pHTHdJMU1wekphTVhHMnRfLXVwTGRra09yM0l3R1NtZG9rVWttam1wMlkwOWUtNThvSVVqT3RjTG9B?oc=5",
-      "publishedAt": "2026-12-09T21:54:38Z",
-      "topic": "Mercado"
-    },
-    {
-      "id": "05de88d675a1",
-      "title": "Dólar recua frente ao real e Ibovespa encerra o dia em alta",
+      "id": "03ed162ec5a1",
+      "title": "Dólar fecha em alta de 1,71%",
       "source": "Agrolink",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd1NfTUpCYURQdEVBZG1tNUMzcnRUTDZvWFdEUE9IZGV2UnB6blhZX2lqbWRBRmpfeVFFd2NkU3pmelQ1ME9jV2MzOWV6UWZCQ1oxWlpMS0dOSk1iemdRQXZXSUlfUGVjLU16NUgzbkduek1WYW5SN1ItaXdOcldVYzZTWGR6NFZPWEw2dl9uYVRVRkl6VGFVaDh6ajhHeHZRaTYycm54WFpxWXot?oc=5",
-      "publishedAt": "2026-12-09T21:53:00Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGdBTW5DQkswdm8yYjJSaEFyeGRocnhKZjZxazctRFJReGJ1Nkx3bzZjS2VLWFE2OGwxT2p5enFka0o1bTZEcVZwQ2FySG9lS0N3QUxEdVo1RWJCY1c0ZFIwQk5QUEpkdXFtTGRzSkRYNEdPOWV6T1JDdFVjLWlwdFlEUQ?oc=5",
+      "publishedAt": "2026-12-10T21:35:00Z",
       "topic": "Câmbio"
     },
     {
-      "id": "6df0ee48f8c2",
-      "title": "Dólar cai 0,66% e volta a fechar abaixo de R$ 5,70 com alívio no risco fiscal",
-      "source": "A Crítica de Campo Grande",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVEtqa1J2STJVb0dwcVdROGk0SFd5NTBtM2pnSlcyUGszcF92MlEzbjdKbTJrSEpHRjQ4Z3FHdXhmeUN4dnc0WFJwV3lIT0Y5cDhFQmxmemg2MEVWMlVhVHJVaHB3YUlMX2VoWW1DWnFVVDRZLU4zTGxPWC1ONVBJeExobmFJNE55?oc=5",
-      "publishedAt": "2026-12-09T21:50:45Z",
+      "id": "f811c76c503e",
+      "title": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
+      "source": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTZmbEwwZFpMMDdPdnZZc0NBZ2hpS0JHSVdHbFBraDlqbEp3YVVSRUQtcGN5OWdrVTlkVE9DcHVHSFltajhwZm1IQWRIOUJGMmt4eU5BVkpmTE5wS2pnc2RLaGxQVjV3MTQ4bHZOQ2Zvd2ZNOG5QdEJJVGJSMlNyRGFnSVA4cDVCZm5aTmQ0Zw?oc=5",
+      "publishedAt": "2026-12-10T21:30:49Z",
       "topic": "Câmbio"
     },
     {
-      "id": "591c86c3c68e",
-      "title": "Ibovespa fecha em alta apesar de projeções mais duras do Fed para 2027; dólar cai a R$ 5,68",
+      "id": "154f4429ec7d",
+      "title": "Ibovespa cai mais de 1,5% e dólar sobe a R$ 5,78 com PEC fiscal desidratada e tombo das Bolsas de NY",
       "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcms4RDBfekc2U1RTT3R6cHJuT2xUbU9hdHQ2MTliUEJZN0gxRldqMmY4eU9vY1RtVHU4TGhoUV95eWhIeW4xUXZCbWtTY0lsWENyMGdyUU9kbC0yY3YwclROVkFpRFpNY2tBdDdFMGwtbGxTLUFuQkwzS19VSlZCWUZjZWFjTG9OeFY4RnpNVG01dWc3QmpZUHhaT3M4SWdVaGlRb3JrMnBPRFRSTWNyVGw4WTE4M3BjcWtueTV2Njl6RHFTYThlcEJB0gHPAUFVX3lxTFBfODJnZ2tfeWp4SlRveFRRSl9RNzN3YllFNWIxd2E5eFZRYlkyeXZ4UUFyM045dS1fNVp0dTlwUGZNNGxmWFcyYmk3NzdWc3g5bEJZZ0JfZV9qeGdsblVGX3RKd190MTQ4b0VUb2tlOFN4Wm0zNXZ6MnVqUlNMNmNkT3ZWaUVhSzhYSl9vcmVLVDhtaVVrNndDOGFBaVY1ZWl3X3piOUtQNXdXS01vV1lRc0E1Q19ucDVmR2VwWWxNRUdZOW5KamFWSnJnT2JUaw?oc=5",
-      "publishedAt": "2026-12-09T21:39:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1LclB5RmZlNzNNdXBqcmkzWlMzOERTeXZzUUVpM25neE1lalZiWFpRQ256ZEJxcEdYQ21SVzFJUUV5aUhfWFhWdjZHM182bV9waENlYkRlR254ckVpRVZtX0doRENHOUlscDZLLUg5TnNSRVk0V0dydnduSkZGUE5JdlJKOEx0bUtSRE03UGp5aXE4SVFrMzFrblNfYmNod19SOC0wOW9oNkxiZjMwNDBWZGtmeGY5RmNTR3JOT3FsajZ3cTZGODgxWnd4eXJwVWJVTUxfRHbSAd4BQVVfeXFMTUFhalllMXhCS0V2czB5VTcyQmo2M3FRZENuS2o4RzBmY2wzRlY2dm5pOGRBc2ZpdU1kbFFKbFpjZkl4bU82NDYwQlNrV2xvMVh3ZHJpeGZndE9ycld4cjdoVm54N2FQVDJ2b09ITGprV0VkazRkSTdHb05OZkFsYUc0b0czeFFFaTVES3I1aklvY3RXb2hxRTljWkotYVMtUk5LUUNaeFpNcmdJZF9OcC1Wb0VPMGN1eThJZjMxYUc3aHNzSWREYTN5c1pRYVVkdzNnQUVSV0o0V3JsVVBB?oc=5",
+      "publishedAt": "2026-12-10T21:26:00Z",
       "topic": "Mercado"
     },
     {
-      "id": "5f094066813b",
-      "title": "Dólar recua 0,66% e volta a fechar abaixo de R$ 5,70",
-      "source": "Canal Rural",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2VWd1ZTQXFUOEhHcXcxS3FsV2dpWTZaUkV6OVo5ejB5bFdsekZuM1JrTWFLcEFKODNZZkxWa3IyWDg4MU5aalBoc2JDWlZKR2stckFEV0tqaEVISUtsd2Y3NlpielJaMFdrMUVrQWUwb1RlYzR5UkdsRzFaS2hoWUJiLUZicFJHTDgxZVRoOVU3UQ?oc=5",
-      "publishedAt": "2026-12-09T21:38:50Z",
-      "topic": "Câmbio"
-    },
-    {
-      "id": "5ffcf0c739d4",
-      "title": "Fechamento (09/12) | Após seis baixas consecutivas, Ibovespa fecha no azul, aos 168.112 pontos",
-      "source": "InvesTalk",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUXlTQzRKbi1oam1fTWlEOFBjRm1wM01kelZpSVRCZ2xxbS1ZRTJNRDZXaEl1dHVOUFpjeHFGSDdPQzkybk5zeUFWQTJKeTBGb1FEcTBqY3pKbzMyTk9rZzBQa0phTFJ3STU0UEdDS29OWWtwNnc?oc=5",
-      "publishedAt": "2026-12-09T21:38:00Z",
+      "id": "727a12175706",
+      "title": "Informações Financeiras",
+      "source": "Enfoque - Informações Financeiras",
+      "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQUUEycmFCbmEzSTktZXFpRWVPTklmWk9kWnlsUzVNM2ZxVld1QjNzbGJmNU5SWkVWNkVMMEVCTFl5YnlRdVZQbDZZTFhlWW5rU2V1MV9qQ2xGb3NudFNMYWJkMGJiN2w4YTdkUFhobWh5OG9abDNIWE9WY3c0YkRDaXhvTk5EVkxoeXhiSzJDZEhheWg2TnZMQktmbDgzZmZWOWY4ekVMT0pRZXZjd0VNTkcyZHQyRHM0Sjg4VElYeWZydHZTeVNmdUZ3VVRVZmhhV1J3c1BvZlhBU3oyNi1keHRqRm5FSV96LW9MWnN2U2QyNUpHakx6UXpyY29WQ2JoLTYxUDdXNmV6a2tEM0NZSXNUblBMWGxyLVJ4V1NaUkJMZTZBOHM5c0tmTGZIdmFKdUhUSUF5QldEb0cwSmF2NjVkUXhCNG45VWdpUTlmT3FsWjc1N0hOYm9tc0N0VFFsUmtadzBhUlYzZHpIOTdIeFZJaG5YdmEtM0tLYTNySF9TeFhEZmVUejhON3I0MHNLcTlqcm1iN3VMbTVQQXplclhzYjNTbzc4ckdiN2o3bHgxQzZIODFYbTd6bUZPZ19sTmJHSUFCTDVFM3g3ZUFpTmZ1UnJ3ZmxPbi1aRjdqMWM4VWZPbFc5MzlJbElvMllSbW9hdjJ6MVlBUTR0?oc=5",
+      "publishedAt": "2026-12-10T21:24:04Z",
       "topic": "Mercado"
     },
     {
-      "id": "c39e74305262",
-      "title": "Ibovespa B3 sobe 0,23%, à espera do último Copom do ano; dólar cai a R$ 5,68",
-      "source": "Bora Investir B3",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjNBWE1ybk5KSmM3RlFKSmQ5a2VCc2tMc0h0T083MmJQWnJLM1VCN21QUTdwVU9jRXlLckUtdEVaUE54Tmwzb3RQLTNwMGdib1VrTEdjQmZhREdLaE56d2R5Vy1IekcxVnBIV2JjNF9iYkhTV0lmRUVVU3duOWNlQUo5UzFLcWZHTUFrRmE0MFlsc2pPdjBHUDNtMG5DS2x6SXNUZy03UktmdjlZeXEzNDVwTXVlX1owQ21F?oc=5",
-      "publishedAt": "2026-12-09T21:35:00Z",
-      "topic": "Mercado"
-    },
-    {
-      "id": "5d3b80ab89db",
-      "title": "Ibovespa fecha com primeira alta de dezembro, após Fed; dólar cai a R$ 5,68",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTF0YmlUems2RWE5akp3NW5YX2NOMzVhYTMzOExrTW5UZzFyREpPUU9GMUROSnRoOEJNLVlnRFh5eldBU1pSV2sxLUVBQmlreDczaGtrOXplYWcwUEszalNhdVdxTEJ6UUtkbTVoZEtxcjVPenlmRVl4YjBMc3dmTWF3U0tORlRqOElLMGlxQQ?oc=5",
-      "publishedAt": "2026-12-09T21:27:43Z",
-      "topic": "Mercado"
-    },
-    {
-      "id": "ae4c1b9af10c",
-      "title": "Congresso analisa medidas que podem gerar ajuste fiscal de R$ 100 bi",
-      "source": "TV Brasil |",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQlBJaGNqbVctRkl0WmtkLU40c1N1XzdJSTBwTmZvQm9xYThnMTJLNE5HMmJPUXBhZ0RpRkJjcm1xZ0VjVEVwbjQ4akN1MExJb2l4NWdJOHM2eTBqM3hvRHdwbGwxal9xelhicW5jaVZ3VEQtZTNrNDZ5bklnN0pQUkhlemQ2Mk5YRC11VEF1ZFRSa09neGM4SVpETFI1Wl84ai1vMXJSSUNUV0N1b2QxMVJ4TWNIOXlCTGh5SjBOZUxHc3M?oc=5",
-      "publishedAt": "2026-12-09T21:11:15Z",
-      "topic": "Fiscal"
-    },
-    {
-      "id": "145bd8fbc219",
-      "title": "Proposta de ajuste fiscal da União prejudica equilíbrio fiscal dos estados",
-      "source": "- Comsefaz",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOUo5LV9INEgtMm5PLWVoaHNVWkl4U2JJNjVVYnFVaF8wR3hXZVdWVzhhekRDamFWeHg3dnFIbG5EbW9seWgxbENxbmQ3M0NBSUZoaGw1Z3MxT0pDUzQyVlBYb1pkX1M0WXJkdjBYaUJzVG10My1hR2lVWEJ6YnUtWUNaSDBBU1hzbGhMMy14OU1Hc3Noc19RZ2VBUXFPWlptSzFxaUpMMA?oc=5",
-      "publishedAt": "2026-12-09T21:03:58Z",
-      "topic": "Fiscal"
-    },
-    {
-      "id": "0178340425c3",
-      "title": "Dólar despenca e fecha a R$ 5,68: entenda o que motivou a queda",
-      "source": "Capital Política",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HLXdleVJtTU5SVW9rNjA0aUhHUEVBMWVZOU9wYTRHUDJWa2RMYy10YUpuRTk5X19lNTJHM2dSN0JpU29fejNzcVNuRVlFeGthNVh5LWZYbHR4SVBFODgyT243ajR2eGVhYndIZWdXZG5xb0tJZzFKWENR?oc=5",
-      "publishedAt": "2026-12-09T20:23:35Z",
-      "topic": "Câmbio"
-    },
-    {
-      "id": "8e1fa6ae16df",
-      "title": "Dólar à vista cede em dia de Fed e diante de ajuste no risco local",
+      "id": "2a29826cb3c1",
+      "title": "Juros futuros têm leve queda e destoam de ativos locais, de olho em atividade e Copom | Finanças",
       "source": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUg1SWtvUE5yZHBWaktrME9qSDNNZmtENVJuQzZnMHhVTWVMOHZqbzdGUjBpT0lHREJWMWE2OGhRSGtfTjNCc2had00zaDZDQUdRVWh0Y2NTaVlJWHFtdUs1NHV0MVhUVmg3UUJTcEpHcHotWk0zc0RfVUR2NVM3NEY2c0t2bnF5QUhzZFFZX0Y4TGpkZUptN3MxaEE5andPNTNQMzVPRVJMZEw0Z1Q3a3NlbXJtZS0zdF8yRkIzR0JMd9IB0AFBVV95cUxQbUlHeTNEekU3YUtRWDhqb2h4Y1FKNW4yMGRUWmJCSlJGYm1EY2I0VlJ3X3RJbXlXQUVJN0dSR3JpSkNNRXRXUHVaSDR2elMxXzZpYmo5ZDlLc2FNWEE4SmhsTUVKdEhLRkt5MV9MbG9NUmQxT0xBZG4xMTQzOW5tRmFfS0FxUU5rd2pwMWZBVkVlUEhXbXEtWVEwYmxjTDNYMjBjX2hqcnVPSFFKMmhXY3VlTi1fWUZQVFByR2NaTDJJRXNERFVKVzExWjFQdWlH?oc=5",
-      "publishedAt": "2026-12-09T20:22:39Z",
-      "topic": "Câmbio"
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1JCR1VzRXNlUnl1UlRSRVhfczZJM3RRcjRqbkdzRHVvNzlqTzFVQnV0ODJHTVo1ZmhNaUV3dUJTZUhIb0NoZXhxdXhJNWFkTUE1MGNVX3ZDQ3phWnBTTi1RYW8yUmVFamxrVVBjdTBncjlnbm02ZmIyYXRLalRDX1VFWEFCSUNFcVQzakR0Q2dvczNRWmxaUU5nXy1LRk5tbE1BNGFBMDg2eFpOUm1QWFJSeW9xR1FGVHJwS2JpWVU2d0EydGxtUDBmbmhlcDF1Y3hFTlB4X0FJQQ?oc=5",
+      "publishedAt": "2026-12-10T20:24:34Z",
+      "topic": "Juros"
     },
     {
-      "id": "91acf8d6b8bc",
-      "title": "Dólar hoje cai e fecha abaixo dos R$ 5,70 após decisão do Fed e à espera do Copom",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTUlqSHh2SzdqWlZjSHB0cW5lejdqUTBNZmo3RTMxUU95UGlzZ3NCbGQ4Yk5neDhTWWtFa1AxVFFnOUxNbnVUcEtoWUw3N3lCVW9RS0VFVEdNNG9GVGdTYkNxSl9wYUoxQVZSWWdNQmk1STVDaFl4WFFBNVU4OHozcVdhZzRQRUQ0YXZoZUIza3RnVDdWX3lFTjBXTknSAaIBQVVfeXFMTXdlNURndnloTjRUWUN4ZnpqSFY3dk5fRTNqSk5oODBjaWlJMy1jaXNNMzhfbW9Hc1AtLWFYTjhKOXpqQVZkQlZJLUhEZ2dLSFZNWnE3bjlxREluQ2lGY3pfTS1lSmJfbFVzSG43YVNzdHdGVFZKQ2VFT3lFZmUwOHJEZHQ5dzhHNDYtd0E4UmtGVFIzNzl1a3JTNVo0MDFsdXlB?oc=5",
-      "publishedAt": "2026-12-09T20:17:48Z",
-      "topic": "Câmbio"
+      "id": "b24992551062",
+      "title": "Tesouro Direto fica vesgo e não apenas por Selic mantida a 13,75% em 2026",
+      "source": "Investidor10",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3JuVVk1M0RZeDZyZE5iY3pDYlRXcUFLa2hjcC1SYTZrODJFTkpUdUVVOXptNUptczMxVmt1c184YVVnOEg0eVlNX3NFXzRTRUQ5SUpLSVpvaTlqYWIzdjdXQ3dMMnAyd2ljc1U1M1FTQ09SU0JJcUpRQXFKYk1FbXYzSmZubzVnTzhZcmZvcFRIRl9ULUhJaE9UU0tKMUEyTDh0T2hzeXJUWlI5ejJyajZkdEFJdU5vQ2t3VDRR0gG-AUFVX3lxTE03cm5VWTUzRFl4NnJkTmJjekNiVFdxQUtraGNwLVJhNms4MkVOSlR1RVU5em01Sm1zMzFWa3VzXzhhVWc4SDR5WU1fc0VfNFNFRDlJSktJWm9pOWphYjN2N1dDd0wycDJ3aWNzVTUzUVNDT1JTQklxSlFBcUpiTUVtdjNKZm5vNWdPOFlyZm9wVEhGX1QtSEloT1RTS0oxQTJMOHRPaHN5clRaUjl6MnJqNmR0QUl1Tm9Da3dUNFE?oc=5",
+      "publishedAt": "2026-12-10T20:21:00Z",
+      "topic": "Juros"
     },
     {
-      "id": "3ad6b0e3e3e5",
-      "title": "PL do ajuste fiscal: Congresso e governo negociam aumento da retenção de recursos do Sistema S",
+      "id": "a4e9515ce5e9",
+      "title": "Quem tem a maior taxa de inflação entre os países do G-20?",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjQxbEw1bjFaMUs1eUFQOFhBNW9KcjBZczZfZF9hN01ocDlocDVlYXZqeS1kNV9fS01CeENwZTBLRVctdUozMFVpUWZtb3EtcGZEN2VnTmE0S3QycWRZMU5zYWlMZk5GOWkxQ2l1bWZGbWhSRkZ5V0lJLV9qaUwxZlJNSFhZZDFQQU92TFJocHpfVmMzWHBKckxyTk1oNUFqbzlMeE1JcjNFb1ZabndnNWtQcVfSAboBQVVfeXFMTS1aUWNEdnZOdk5VazQ4X0s0M0xpSDNEZUs5MTl5eHhyTUNrdU9BNW42WTJOcDlBSHA0bWVhanFfSUVoaEJqZkJMczdmSjR6X2N4cTJFNXpvSjlkOU52cV9wTS1ndXpaOHVHazl0VDlRQ3duZFg5UkxyVXZlZXM5aUNkSFR3U2NjQzVkVEZzMmJTNG0xN1BfOGVJdFUtS0VvRERBY2xxaTBGOVFHLUJCSXhRajJ1TExrRENR?oc=5",
+      "publishedAt": "2026-12-10T20:00:00Z",
+      "topic": "Inflação"
+    },
+    {
+      "id": "9491b69a30be",
+      "title": "Ouro tem forte queda com inflação elevada nos EUA e Fed ‘hawkish’",
       "source": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbF96Uk4wVk1mOUdBSHhoZlAwa3FaREtuUXpNdllRV1FWaXlnV0tmMi15TE5Jb0d2Slo2QVB3VVZYZjY3X3VsQkl3QTRGUVExcDlTS3daYW51dEttbmw4QmZLeDJCeEMxM3NfV0Y2SU9zd2FMQ0xqM0t4ZlpNbGM4dzBnODF5NXJOeGtlMlk2SFhjd3pjVk9ZQ2twNnBZdDFwdGdIX3BxaXlSdExFZmpfLTB0SXFYVVJ6ZlRjbzZITmVESDR3UUJOMEJGRWxCMGhjS2d1MzFqVWVXV0lkWkhnUVZVWVhXUdIB9AFBVV95cUxPRnRLUk1GY29vdFRkWkVuUzN5Z0xMT1pyUzlRbnFSaW91MWxkdXd0VlRtWmJLRkJ0Q2pPOGtfbWgwdTJrNXBYa05nV2czNjVVSFVmZGRRbDVVRlhEMDluYlBSdjdnc2MyOG9YMTMyUUxXeWNCY0hjeThlRkVpMU1qZ09QSG9JeVNCRlBjTTl1d3V6LUdERERBYzUweGp6YlE4S1QyYkRvNkY2T1YzdWVkbDRPOU1yalZQcDJhTFc5Mjg5SHgyMFFibE9HaHFQcEhId29obGpndUljalh4NTdoVkJ0bmxjS1VBZUU4dlNuX3ZFQXli?oc=5",
-      "publishedAt": "2026-12-09T19:14:41Z",
-      "topic": "Fiscal"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0M0M1NYMzdRUXpheUpGdl9rTkowb0JnVVhCdEV0STk5VW82dkdZU1JEbnZGQTVTc2VpWGNnSEdoYzRjZ3Q3TWpXaV9vOTRnNUxnZ3BLRFV0cXlGX0hhU0xzY2hsa2E1RWk2OFVsaWJPbmFYVmtJa1RKUHVoM2VPRHdjZy1udDB1Smltb1ZnVDVoX0ZzRmpDSnl6d3FucHJibmJGdFNNWHVZWVZlYi1WQzRPeUJLMFhCMzBPVUh30gHMAUFVX3lxTE90cEJ3TTR1RXFzVVpmNGpmXzhEanZRYWJTb1NURUhqaDBheGhBTkNWQkRmUW9vejFIellkRXVEU0RIcExmb1Z3b0g0UjNERkxtM2dtQ0NHa2FvZ21PMExfbHZReUFoWl9oZEFzc24wODZSb0xTZlI4M1ZieVJNODBJRXhqTmFaOEU1QkNwcGNzV2RoZFo1eGlwNE5wNjNMT1BEU1BoMERxcVE1akZ4enEwdUhpbDNqM2pfWnNES2FEZkZnbGg0ejVxcC1ZZw?oc=5",
+      "publishedAt": "2026-12-10T19:06:49Z",
+      "topic": "Inflação"
+    },
+    {
+      "id": "ec126e98b3eb",
+      "title": "Inflação em linha, mas o Fed segue em modo de aperto",
+      "source": "connection.avenue.us",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZE90d1ZZd1V5UEgwRjB2WXRVcVd6YTFzVEhsMUFxeEFCdTV5T0xhNUsxMy1tV0R1ZGRCc2dWbG4zbmxmWkFLQkMyMl9acEhTTWt5bWxjOGtuOExlbGZnR3JoVDFuNFRiaGwtMTYza2NEZDNvSEJvTnduckltUTZMaVpnNGhrOEMybjdfcTRpaVBRdjl1?oc=5",
+      "publishedAt": "2026-12-10T18:26:16Z",
+      "topic": "Inflação"
+    },
+    {
+      "id": "be88518c2147",
+      "title": "Inflação nos EUA perde força, mas pressão nos serviços mantém novas altas de juros no radar",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbmJrT1o0QlBTNmwtb0pWTTdVcUpFNWthRnRISXdKRF9ic09MZWdrZ09HZVRRNHkzZnpENXJ6dURFdmZrdzBUVzNIN0xDaEpXZTFMVW41aVpEdG1uN0RMWkpiWTN0YWZXMEVNTnB3aFU5SjZDaGVEVjNIMElOZUNneHhTWkpDSS1wc3Y5bkhDZzZ2M18tR294WFRwaHVrRzV1dkZPZ2RBQ1hjcVJxTW4yYjNDX3ZSNlFBbWFJMFVqLXpkZ3FoTlVlU1hYQmgxeDJ0QTMxYURsVUdHT2c?oc=5",
+      "publishedAt": "2026-12-10T16:07:45Z",
+      "topic": "Inflação"
     }
   ],
   "impostometro": {
@@ -8015,140 +8025,140 @@
   "sources": {
     "bcb-13762": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:07Z"
+      "updatedAt": "2026-12-11T03:21:48Z"
     },
     "bcb-13761": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:08Z"
+      "updatedAt": "2026-12-11T03:21:48Z"
     },
     "bcb-3698": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:09Z"
+      "updatedAt": "2026-12-11T03:21:49Z"
     },
     "bcb-433": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:10Z"
+      "updatedAt": "2026-12-11T03:21:50Z"
     },
     "bcb-13522": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:11Z"
+      "updatedAt": "2026-12-11T03:21:51Z"
     },
     "bcb-432": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:12Z"
+      "updatedAt": "2026-12-11T03:21:52Z"
     },
     "bcb-13961": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:13Z"
+      "updatedAt": "2026-12-11T03:21:53Z"
     },
     "bcb-4616": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:14Z"
+      "updatedAt": "2026-12-11T03:21:54Z"
     },
     "bcb-4606": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:14Z"
+      "updatedAt": "2026-12-11T03:21:54Z"
     },
     "bcb-1788": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:15Z"
+      "updatedAt": "2026-12-11T03:21:55Z"
     },
     "bcb-4380": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:16Z"
+      "updatedAt": "2026-12-11T03:21:56Z"
     },
     "bcb-5793": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:17Z"
+      "updatedAt": "2026-12-11T03:21:57Z"
     },
     "bcb-5727": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:18Z"
+      "updatedAt": "2026-12-11T03:21:58Z"
     },
     "bcb-7326": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:19Z"
+      "updatedAt": "2026-12-11T03:21:59Z"
     },
     "rfb-revenue": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:21Z"
+      "updatedAt": "2026-12-11T03:22:02Z"
     },
     "yahoo-EWZ": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:22Z"
+      "updatedAt": "2026-12-11T03:22:02Z"
     },
     "yahoo-BVSP": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:22Z"
+      "updatedAt": "2026-12-11T03:22:02Z"
     },
     "yahoo-BTC-USD": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:22Z"
+      "updatedAt": "2026-12-11T03:22:02Z"
     },
     "bcb-1": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:23Z"
+      "updatedAt": "2026-12-11T03:22:03Z"
     },
     "focus-ipca": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:24Z"
+      "updatedAt": "2026-12-11T03:22:05Z"
     },
     "focus-pib-total": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:26Z"
+      "updatedAt": "2026-12-11T03:22:06Z"
     },
     "b3-DI1F27": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:27Z"
+      "updatedAt": "2026-12-11T03:22:07Z"
     },
     "b3-DI1F28": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:28Z"
+      "updatedAt": "2026-12-11T03:22:08Z"
     },
     "b3-DI1F29": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:29Z"
+      "updatedAt": "2026-12-11T03:22:09Z"
     },
     "b3-DI1F30": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:30Z"
+      "updatedAt": "2026-12-11T03:22:09Z"
     },
     "b3-DI1F31": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:31Z"
+      "updatedAt": "2026-12-11T03:22:10Z"
     },
     "b3-DI1F32": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:31Z"
+      "updatedAt": "2026-12-11T03:22:11Z"
     },
     "b3-DI1F33": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:32Z"
+      "updatedAt": "2026-12-11T03:22:11Z"
     },
     "b3-DI1F34": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:33Z"
+      "updatedAt": "2026-12-11T03:22:12Z"
     },
     "b3-DI1F35": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:34Z"
+      "updatedAt": "2026-12-11T03:22:13Z"
     },
     "b3-IBOV": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:35Z"
+      "updatedAt": "2026-12-11T03:22:13Z"
     },
     "janjometro": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:35Z"
+      "updatedAt": "2026-12-11T03:22:14Z"
     },
     "impostometro": {
       "status": "stale",
       "updatedAt": "2026-11-12T18:14:34Z",
-      "error": "SSLError: HTTPSConnectionPool(host='impostometro.com.br', port=443): Max retries exceeded with url: /Contador/Brasil?dataInicial=01%2F01%2F2026&dataFinal=10%2F12%2F2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local is"
+      "error": "SSLError: HTTPSConnectionPool(host='impostometro.com.br', port=443): Max retries exceeded with url: /Contador/Brasil?dataInicial=01%2F01%2F2026&dataFinal=11%2F12%2F2026 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local is"
     },
     "news": {
       "status": "ok",
-      "updatedAt": "2026-12-10T00:52:39Z"
+      "updatedAt": "2026-12-11T03:22:17Z"
     }
   }
 }
