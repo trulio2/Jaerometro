@@ -1,21 +1,21 @@
 {
   "key": "focus-ipca",
-  "updatedAt": "2026-12-20T15:40:40Z",
+  "updatedAt": "2026-12-21T19:48:01Z",
   "value": [
     {
       "date": "2026",
       "label": "2026",
-      "value": 5.2
+      "value": 5.2028
     },
     {
       "date": "2027",
       "label": "2027",
-      "value": 5.3188
+      "value": 5.3765
     },
     {
       "date": "2028",
       "label": "2028",
-      "value": 4.02
+      "value": 4.0728
     },
     {
       "date": "2029",
@@ -25,7 +25,7 @@
     {
       "date": "2030",
       "label": "2030",
-      "value": 3.925
+      "value": 3.95
     }
   ]
 }
