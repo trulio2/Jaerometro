@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:56:41.716589Z",
+  "generatedAt": "2026-12-28T20:47:47.059764Z",
   "metrics": [
     {
       "id": "debt",
@@ -76,8 +76,8 @@
       "id": "ibov",
       "label": "IBOVESPA",
       "description": "Índice da bolsa brasileira",
-      "value": "166.987 pts",
-      "delta": "-6,37%",
+      "value": "166.855 pts",
+      "delta": "-6,44%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -90,8 +90,8 @@
       "id": "ewz",
       "label": "EWZ",
       "description": "ETF Brasil em Nova York",
-      "value": "US$ 30,32",
-      "delta": "-8,87%",
+      "value": "US$ 30,09",
+      "delta": "-9,54%",
       "deltaLabel": "no mês",
       "trend": "down",
       "tone": "negative",
@@ -126,7 +126,7 @@
       "severity": "normal",
       "icon": "currency",
       "source": "Janjômetro API",
-      "updatedAt": "2026-12-27T16:56:41.716589Z"
+      "updatedAt": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "interest",
@@ -1017,11 +1017,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 5.6779,
+              "value": 5.6691,
               "open": 5.5686,
               "high": 5.7868,
               "low": 5.5686,
-              "close": 5.6779
+              "close": 5.6691
             }
           ]
         }
@@ -1900,11 +1900,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 30.32,
-              "open": 30.25,
-              "high": 30.455,
-              "low": 30.25,
-              "close": 30.32
+              "value": 30.095,
+              "open": 30.01,
+              "high": 30.15,
+              "low": 29.97,
+              "close": 30.095
             }
           ]
         }
@@ -2783,11 +2783,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 166987.4375,
-              "open": 166987.4375,
-              "high": 166987.4375,
-              "low": 166987.4375,
-              "close": 166987.4375
+              "value": 166855.4844,
+              "open": 166983.2969,
+              "high": 166995.2656,
+              "low": 165165.7344,
+              "close": 166855.4844
             }
           ]
         }
@@ -3666,11 +3666,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 49895.5117,
-              "open": 49297.4648,
-              "high": 50029.5078,
-              "low": 49126.2188,
-              "close": 49895.5117
+              "value": 48607.6602,
+              "open": 49241.2656,
+              "high": 49326.0664,
+              "low": 47721.8945,
+              "close": 48607.6602
             }
           ]
         }
@@ -4549,11 +4549,11 @@
             {
               "date": "2026-12",
               "label": "12/26",
-              "value": 283301.7259,
-              "open": 274517.8625,
-              "high": 289510.7557,
-              "low": 273564.262,
-              "close": 283301.7259
+              "value": 275561.6864,
+              "open": 274204.9116,
+              "high": 285440.081,
+              "low": 265744.1417,
+              "close": 275561.6864
             }
           ]
         }
@@ -6599,11 +6599,6 @@
           "suffix": " bi",
           "points": [
             {
-              "date": "2024-11",
-              "label": "11/24",
-              "value": 425.9724
-            },
-            {
               "date": "2024-12",
               "label": "12/24",
               "value": 428.347
@@ -6717,6 +6712,11 @@
               "date": "2026-10",
               "label": "10/26",
               "value": 437.5908
+            },
+            {
+              "date": "2026-11",
+              "label": "11/26",
+              "value": 438.5739
             }
           ]
         }
@@ -7149,17 +7149,17 @@
             {
               "date": "2026",
               "label": "2026",
-              "value": 5.2028
+              "value": 5.2133
             },
             {
               "date": "2027",
               "label": "2027",
-              "value": 5.3765
+              "value": 5.3818
             },
             {
               "date": "2028",
               "label": "2028",
-              "value": 4.0728
+              "value": 4.0952
             },
             {
               "date": "2029",
@@ -7193,7 +7193,7 @@
             {
               "date": "2026",
               "label": "2026",
-              "value": 1.6949
+              "value": 1.6725
             },
             {
               "date": "2027",
@@ -7208,7 +7208,7 @@
             {
               "date": "2029",
               "label": "2029",
-              "value": 1.97
+              "value": 1.935
             },
             {
               "date": "2030",
@@ -7228,7 +7228,7 @@
       "series": [
         {
           "id": "di-curve-today",
-          "label": "Sessão 23/12",
+          "label": "Sessão 28/12",
           "color": "#ff4d5e",
           "axis": "left",
           "type": "area",
@@ -7238,47 +7238,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.653
+              "value": 13.654
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.54
+              "value": 13.495
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.38
+              "value": 13.405
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 13.49
+              "value": 13.54
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 13.57
+              "value": 13.625
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 13.67
+              "value": 13.725
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 13.745
+              "value": 13.79
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 13.775
+              "value": 13.835
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 13.81
+              "value": 13.84
             }
           ]
         },
@@ -7294,47 +7294,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.654
+              "value": 13.652
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 13.508
+              "value": 13.468
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 13.365
+              "value": 13.341
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 13.481
+              "value": 13.47
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 13.563
+              "value": 13.562
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 13.657
+              "value": 13.661
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 13.728
+              "value": 13.73
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 13.756
+              "value": 13.758
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 13.798
+              "value": 13.787
             }
           ]
         },
@@ -7350,47 +7350,47 @@
             {
               "date": "2027",
               "label": "jan/27",
-              "value": 13.699
+              "value": 13.672
             },
             {
               "date": "2028",
               "label": "jan/28",
-              "value": 14.645
+              "value": 13.7
             },
             {
               "date": "2029",
               "label": "jan/29",
-              "value": 15.08
+              "value": 13.705
             },
             {
               "date": "2030",
               "label": "jan/30",
-              "value": 15.215
+              "value": 13.835
             },
             {
               "date": "2031",
               "label": "jan/31",
-              "value": 15.265
+              "value": 13.93
             },
             {
               "date": "2032",
               "label": "jan/32",
-              "value": 15.32
+              "value": 14.03
             },
             {
               "date": "2033",
               "label": "jan/33",
-              "value": 15.345
+              "value": 14.11
             },
             {
               "date": "2034",
               "label": "jan/34",
-              "value": 15.335
+              "value": 14.165
             },
             {
               "date": "2035",
               "label": "jan/35",
-              "value": 15.315
+              "value": 14.17
             }
           ]
         }
@@ -7610,6 +7610,11 @@
               "date": "2026-12-23",
               "label": "23/12",
               "value": 13.67
+            },
+            {
+              "date": "2026-12-28",
+              "label": "28/12",
+              "value": 13.725
             }
           ]
         },
@@ -7820,6 +7825,11 @@
               "date": "2026-12-23",
               "label": "23/12",
               "value": 13.81
+            },
+            {
+              "date": "2026-12-28",
+              "label": "28/12",
+              "value": 13.84
             }
           ]
         }
@@ -7832,49 +7842,49 @@
       "severity": "critical",
       "title": "Dívida Pública em Zona de Risco",
       "message": "Dívida bruta do governo geral em 83,28% do PIB. Acima da barreira de 80%, com trajetória de alta.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-2",
       "severity": "warning",
       "title": "Juro Real Elevado",
       "message": "Juro real ex-post em 8,52%. Custo de carregamento da dívida pressiona o resultado fiscal.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-3",
       "severity": "warning",
       "title": "Saída Líquida de Capital",
       "message": "Fluxo financeiro externo negativo em US$ 3,7 bi no mês. Pressão sobre o câmbio.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-4",
       "severity": "warning",
       "title": "Inflação Acima da Meta",
       "message": "IPCA acumulado em 12 meses em 4,82%. Risco de reprecificação da curva de juros.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-5",
       "severity": "warning",
       "title": "Queda na Arrecadação",
       "message": "Arrecadação federal caiu 13,62% na comparação mensal.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-6",
       "severity": "warning",
       "title": "Estresse no Mercado Acionário",
-      "message": "EWZ -8,87% e IBOVESPA -6,37% no mês. Piora na percepção de risco.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "message": "EWZ -9,54% e IBOVESPA -6,44% no mês. Piora na percepção de risco.",
+      "at": "2026-12-28T20:47:47.059764Z"
     },
     {
       "id": "alert-7",
       "severity": "info",
       "title": "Sistema Iniciado",
       "message": "Monitoramento macro-financeiro carregado a partir da base pública.",
-      "at": "2026-12-27T16:56:41.716589Z"
+      "at": "2026-12-28T20:47:47.059764Z"
     }
   ],
   "news": [
@@ -8120,146 +8130,147 @@
     }
   ],
   "impostometro": {
-    "value": 4059794871131.2295,
+    "value": 4072362248588.338,
     "incrementPerSecond": 145455.7576054282,
-    "updatedAt": "2026-12-27T16:57:06Z"
+    "updatedAt": "2026-12-28T20:48:12Z"
   },
   "sources": {
     "bcb-13762": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:42Z"
+      "updatedAt": "2026-12-28T20:47:48Z"
     },
     "bcb-13761": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:43Z"
+      "updatedAt": "2026-12-28T20:47:48Z"
     },
     "bcb-3698": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:44Z"
+      "updatedAt": "2026-12-28T20:47:49Z"
     },
     "bcb-433": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:44Z"
+      "updatedAt": "2026-12-28T20:47:50Z"
     },
     "bcb-13522": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:45Z"
+      "updatedAt": "2026-12-28T20:47:51Z"
     },
     "bcb-432": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:46Z"
+      "updatedAt": "2026-12-28T20:47:52Z"
     },
     "bcb-13961": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:47Z"
+      "updatedAt": "2026-12-28T20:47:53Z"
     },
     "bcb-4616": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:48Z"
+      "updatedAt": "2026-12-28T20:47:54Z"
     },
     "bcb-4606": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:48Z"
+      "updatedAt": "2026-12-28T20:47:55Z"
     },
     "bcb-1788": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:49Z"
+      "updatedAt": "2026-12-28T20:47:56Z"
     },
     "bcb-4380": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:50Z"
+      "updatedAt": "2026-12-28T20:47:56Z"
     },
     "bcb-5793": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:51Z"
+      "updatedAt": "2026-12-28T20:47:56Z"
     },
     "bcb-5727": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:51Z"
+      "updatedAt": "2026-12-28T20:47:57Z"
     },
     "bcb-7326": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:51Z"
+      "updatedAt": "2026-12-28T20:47:58Z"
     },
     "rfb-revenue": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:54Z"
+      "updatedAt": "2026-12-28T20:48:01Z"
     },
     "yahoo-EWZ": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:54Z"
+      "updatedAt": "2026-12-28T20:48:01Z"
     },
     "yahoo-BVSP": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:54Z"
+      "updatedAt": "2026-12-28T20:48:02Z"
     },
     "yahoo-BTC-USD": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:54Z"
+      "updatedAt": "2026-12-28T20:48:02Z"
     },
     "bcb-1": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:55Z"
+      "updatedAt": "2026-12-28T20:48:03Z"
     },
     "focus-ipca": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:57Z"
+      "updatedAt": "2026-12-28T20:48:05Z"
     },
     "focus-pib-total": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:58Z"
+      "updatedAt": "2026-12-28T20:48:06Z"
     },
     "b3-DI1F27": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:56:59Z"
+      "updatedAt": "2026-12-28T20:48:07Z"
     },
     "b3-DI1F28": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:00Z"
+      "updatedAt": "2026-12-28T20:48:07Z"
     },
     "b3-DI1F29": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:00Z"
+      "updatedAt": "2026-12-28T20:48:08Z"
     },
     "b3-DI1F30": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:01Z"
+      "updatedAt": "2026-12-28T20:48:08Z"
     },
     "b3-DI1F31": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:02Z"
+      "updatedAt": "2026-12-28T20:48:09Z"
     },
     "b3-DI1F32": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:02Z"
+      "updatedAt": "2026-12-28T20:48:09Z"
     },
     "b3-DI1F33": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:03Z"
+      "updatedAt": "2026-12-28T20:48:10Z"
     },
     "b3-DI1F34": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:03Z"
+      "updatedAt": "2026-12-28T20:48:10Z"
     },
     "b3-DI1F35": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:04Z"
+      "updatedAt": "2026-12-28T20:48:11Z"
     },
     "b3-IBOV": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:05Z"
+      "updatedAt": "2026-12-28T20:48:11Z"
     },
     "janjometro": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:06Z"
+      "updatedAt": "2026-12-28T20:48:12Z"
     },
     "impostometro": {
       "status": "ok",
-      "updatedAt": "2026-12-27T16:57:06Z"
+      "updatedAt": "2026-12-28T20:48:12Z"
     },
     "news": {
-      "status": "ok",
-      "updatedAt": "2026-12-27T16:57:09Z"
+      "status": "stale",
+      "updatedAt": "2026-12-27T16:57:09Z",
+      "error": "ValueError: fiscal: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ajuste%20fiscal%20when%3A7d&hl=pt-BR&gl=BR&ceid=BR:pt-419; juros: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Copom%20OR%20Selic%20OR%20%22juros%20futuros%2"
     }
   }
 }
