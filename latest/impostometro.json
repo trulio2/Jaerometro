@@ -1,9 +1,9 @@
 {
   "key": "impostometro",
-  "updatedAt": "2026-12-31T17:52:33Z",
+  "updatedAt": "2027-01-01T18:09:54Z",
   "value": {
-    "value": 4110064380959.665,
-    "incrementPerSecond": 145455.7576054282,
-    "updatedAt": "2026-12-31T17:52:33Z"
+    "value": 0.0,
+    "incrementPerSecond": 171156.8048771157,
+    "updatedAt": "2027-01-01T18:09:54Z"
   }
 }
